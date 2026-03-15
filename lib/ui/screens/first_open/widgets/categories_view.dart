@@ -50,9 +50,9 @@ class _EmptyCategoriesState extends ConsumerWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           const SizedBox(height: 30),
-          Text('Все категории удалены (', style: theme.styleParagraphMedium),
+          Text('Все категории удалены (', style: theme.styleParagraph2Medium),
           const SizedBox(height: 5),
-          Text('Добавьте категории чтобы продолжить', style: theme.styleParagraphExp),
+          Text('Добавьте категории чтобы продолжить', style: theme.styleParagraph2Exp),
           const SizedBox(height: 15),
           Row(mainAxisAlignment: MainAxisAlignment.center, children: [_AddCategoryButton()]),
         ],

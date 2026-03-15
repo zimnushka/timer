@@ -35,7 +35,7 @@ class _CategoryTypesCard extends ConsumerWidget {
           children: [
             Row(
               children: [
-                Text(item.name, style: theme.styleParagraphMedium),
+                Text(item.name, style: theme.styleParagraph2Medium),
                 const Spacer(),
                 AppSingleGesture(
                   onTap: () {

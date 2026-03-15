@@ -4,13 +4,16 @@ import 'package:flutter/material.dart';
 class AppTheme extends Equatable {
   AppTheme({
     this.colorError = Colors.red,
-    this.colorAccent = Colors.pink,
+    this.colorAccent = const Color(0xFF97A55D),
     this.colorBackground = Colors.white,
-    this.colorCard = const Color.fromARGB(255, 216, 216, 216),
-    this.colorText = Colors.black,
+    this.colorCard = const Color(0xFFF9F9F7),
+    this.colorText = const Color(0xFF313131),
   }) : styleHeader = TextStyle(fontWeight: FontWeight.w500, fontSize: 25, color: colorText),
-       styleParagraphExp = TextStyle(fontWeight: FontWeight.w300, fontSize: 15, color: colorText),
-       styleParagraphMedium = TextStyle(fontWeight: FontWeight.w500, fontSize: 15, color: colorText),
+       styleHeaderBig = TextStyle(fontWeight: FontWeight.w500, fontSize: 40, color: colorText),
+       styleParagraph1Exp = TextStyle(fontWeight: FontWeight.w300, fontSize: 19, color: colorText),
+       styleParagraph1Medium = TextStyle(fontWeight: FontWeight.w500, fontSize: 19, color: colorText),
+       styleParagraph2Exp = TextStyle(fontWeight: FontWeight.w300, fontSize: 15, color: colorText),
+       styleParagraph2Medium = TextStyle(fontWeight: FontWeight.w500, fontSize: 15, color: colorText),
        styleInfoExp = TextStyle(fontWeight: FontWeight.w300, fontSize: 12, color: colorText),
        styleInfoMedium = TextStyle(fontWeight: FontWeight.w500, fontSize: 12, color: colorText);
 
@@ -27,8 +30,11 @@ class AppTheme extends Equatable {
   final Color colorError;
 
   final TextStyle styleHeader;
-  final TextStyle styleParagraphExp;
-  final TextStyle styleParagraphMedium;
+  final TextStyle styleHeaderBig;
+  final TextStyle styleParagraph1Exp;
+  final TextStyle styleParagraph1Medium;
+  final TextStyle styleParagraph2Exp;
+  final TextStyle styleParagraph2Medium;
   final TextStyle styleInfoExp;
   final TextStyle styleInfoMedium;
 

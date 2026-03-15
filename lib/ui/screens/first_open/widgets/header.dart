@@ -5,7 +5,7 @@ class _Header extends ConsumerWidget {
 
   TextSpan coloredText(String value, AppTheme theme) {
     return TextSpan(
-      style: theme.styleParagraphExp.copyWith(
+      style: theme.styleParagraph2Exp.copyWith(
         color: Color.alphaBlend(Color(value.hashCode * DateTime.now().toIso8601String().hashCode), theme.colorText),
       ),
       text: value,
@@ -27,23 +27,23 @@ class _Header extends ConsumerWidget {
             text: TextSpan(
               children: [
                 TextSpan(
-                  style: theme.styleParagraphMedium.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Medium.copyWith(color: theme.colorText),
                   text: 'Cоздайте свои ',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphMedium.copyWith(color: theme.colorAccent),
+                  style: theme.styleParagraph2Medium.copyWith(color: theme.colorAccent),
                   text: 'категории',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphMedium.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Medium.copyWith(color: theme.colorText),
                   text: ' и ',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphMedium.copyWith(color: theme.colorAccent),
+                  style: theme.styleParagraph2Medium.copyWith(color: theme.colorAccent),
                   text: 'типы',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphMedium.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Medium.copyWith(color: theme.colorText),
                   text: ' действий',
                 ),
               ],
@@ -54,23 +54,23 @@ class _Header extends ConsumerWidget {
             text: TextSpan(
               children: [
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorText),
                   text: 'Мы сделали подборку часто используемых ',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorAccent),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorAccent),
                   text: 'категорий',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorText),
                   text: ', они нужны для разделения и быстрого поиска ',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorAccent),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorAccent),
                   text: 'типов',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorText),
                   text: ', а уже сами типы и будут отображаться в статистике.',
                 ),
               ],
@@ -81,19 +81,19 @@ class _Header extends ConsumerWidget {
             text: TextSpan(
               children: [
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorText),
                   text: 'Добавьте ',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorAccent),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorAccent),
                   text: 'типы',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorText),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorText),
                   text: ' действий, которыми вы занимаетесь в течении дня и распределите их между',
                 ),
                 TextSpan(
-                  style: theme.styleParagraphExp.copyWith(color: theme.colorAccent),
+                  style: theme.styleParagraph2Exp.copyWith(color: theme.colorAccent),
                   text: ' категориями.',
                 ),
               ],

@@ -78,7 +78,7 @@ class AppButton extends ConsumerWidget {
                     Text(
                       text.toLowerCase(),
                       textAlign: TextAlign.center,
-                      style: theme.styleParagraphMedium.copyWith(color: theme.colorBackground, height: 1),
+                      style: theme.styleParagraph2Medium.copyWith(color: theme.colorBackground, height: 1),
                     ),
                     if (suffix != null) suffix.call(theme.colorBackground, state),
                   ],
@@ -141,7 +141,7 @@ class AppButton extends ConsumerWidget {
                     Text(
                       text.toLowerCase(),
                       textAlign: TextAlign.center,
-                      style: theme.styleParagraphMedium.copyWith(color: theme.colorText, height: 1),
+                      style: theme.styleParagraph2Medium.copyWith(color: theme.colorText, height: 1),
                     ),
                     if (suffix != null) suffix.call(theme.colorText, state),
                   ],

@@ -20,4 +20,11 @@ class TimerExtend extends LocalRepositoryExtend {
       "INSERT INTO $tableName (startTime, typeName, stopTime) VALUES ('${item.startTime.toIso8601String()}', '${item.typeName}', '${item.stopTime?.toIso8601String()}')",
     );
   }
+
+  Future<void> stopTimer(TimerData item, DateTime stopTime) async {
+    await (await repository.db).rawUpdate("UPDATE $tableName SET stopTime = ? WHERE startTime = ?", [
+      stopTime.toIso8601String(),
+      item.startTime.toIso8601String(),
+    ]);
+  }
 }
